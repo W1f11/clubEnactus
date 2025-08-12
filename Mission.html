@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mission.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  
+</head>
+<body>
+    <header>
+        <div class="logo">
+          <img src="logo.png" alt="Enactus Logo" />
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Membres</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      
+        <div class="menu-toggle">☰</div>
+      </header>
+      <section class="mission-section">
+        <h2 class="section-title">Mission</h2>
+      
+        <div class="container">
+          <img src="Compétition (1).JPG" alt="Description" />
+          <p>
+            ⇒ Enactus FSBM a pour mission de mobiliser les étudiants pour devenir des leaders engagés en réalisant des projets innovants qui offrent des solutions durables aux défis sociaux et environnementaux.
+          </p>
+        </div>
+      </section>
+      <!-- achievements Section -->
+  <section id="achievements" class="section">
+    <div class="section-container">
+      <h2 class="section-title">Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <i class="fas fa-trophy"></i>
+          <h3>Top national</h3>
+          <p>Top 12 du Maroc </p>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-people-carry"></i>
+          <h3>Demi-finaliste Enactus</h3>
+          <p>Demi finaliste 2023-2024 </p>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-project-diagram"></i>
+          <h3>Prix Got Impact</h3>
+          <p>gagnant de prix Enactus Got Impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2 class="section-title">Nos projets</h2>
+  <!-- Ajouter ce conteneur pour que le tableau puisse s’y insérer -->
+  <div id="table-container"></div>
+
+  <script>
+    const table = document.createElement("table");
+  
+    // Tableau des chemins d’images et textes correspondants
+    const images = [
+      { src: "voltainos.png", text: "Avec sa solution énergétique durable, VOLTAINOS combine l'énergie éolienne avec la technologie piézo électrique pour une production d'électricité flexible et durable." },
+      { src: "uniride.png", text: "une application mobile optimise le transport étudiant au Maroc avec covoiturage adaptatif, promouvant mobilité durable, économique et sécurisée. " },
+      { src: "sitauti.png", text: "Une plateforme interactive dédiée à l'autisme, offrant divers moyens de soutien aux autistes, leurs familles et aidants,répondant à un besoin social urgent" },
+      { src: "potrinov.png", text: "POTRINOV réinvente l’art de la poterie en alliant savoir-faire traditionnel et innovation moderne. Avec des créations uniques et un service digital en cours de finalisation, nous offrirons à nos partenaires une visibilité authentique et engageante. Ce projet vise à soutenir un artisanat durable et éco-responsable, tout en promettant une expérience enrichissante pour tous." }
+    ];
+  
+    // Créer la première ligne (images)
+    const row1 = document.createElement("tr");
+    images.forEach(item => {
+      const cell = document.createElement("td");
+      const img = document.createElement("img");
+      img.src = item.src;
+      img.alt = "Image";
+      img.style.width = "120px";
+      img.style.height = "120px";
+      img.style.objectFit = "cover";
+      cell.appendChild(img);
+      row1.appendChild(cell);
+    });
+    table.appendChild(row1);
+  
+    // Créer la deuxième ligne (textes)
+    const row2 = document.createElement("tr");
+    images.forEach(item => {
+      const cell = document.createElement("td");
+      cell.textContent = item.text;
+      row2.appendChild(cell);
+    });
+    table.appendChild(row2);
+  
+    document.getElementById("table-container").appendChild(table);
+  </script>
+    
+  </section>  
+
+</body>
+</html>

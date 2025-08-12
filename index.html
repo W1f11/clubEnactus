@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enactus</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Enactus Logo" />
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Accueil</a></li>
+        <li><a href="Mission.html">Mission</a></li>
+        <li><a href="#">Membres</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle">☰</div>
+  </header>
+
+  <section class="container">
+    <div class="slider-wrapper">
+      <div class="slider">
+        <img id="slide-1" src="Compétition.JPG" alt="Compétition 1" />
+        <img id="slide-2" src="Compétition Phase des Ligues.JPG" alt="Compétition Phase des Ligues" />
+        <img id="slide-3" src="Compétition Demi Final.JPG" alt="Compétition Demi Final" />
+      </div>
+      <div class="slider-nav">
+        <a href="#slide-1"></a>
+        <a href="#slide-2"></a>
+        <a href="#slide-3"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="bureau" class="section">
+    <div class="section-container">
+      <h2 class="section-title">Leadership Team</h2>
+      <div class="bureau-grid">
+        <div class="bureau-card">
+          <img src="younes.png" alt="Team leader">
+          <h3> Younes TAOUMI </h3>
+          <p class="role">Team leader</p>
+        </div>
+        <div class="bureau-card">
+          <img src="maryam.png" alt="Vice President">
+          <h3>Maryam BADRI </h3>
+          <p class="role">Vice Team leader </p>
+        </div>
+        <div class="bureau-card">
+          <img src="wiam.png" alt="Vice President Project">
+          <h3>Wiam ABOUTARA BELRHIT</h3>
+          <p class="role">Vice President Project</p>
+        </div>
+      </div><br/>
+      <div class="bureau-grid">
+        <div class="bureau-card">
+          <img src="ammar.png" alt="Event Manager">
+          <h3>Ammar MASSAOUDI </h3>
+          <p class="role">Communication Manager</p>
+        </div>
+        <div class="bureau-card">
+          <img src="hind.png" alt="Human resources">
+          <h3>Hind ZAKY </h3>
+          <p class="role">Human Resources Manager</p>
+        </div>
+        <div class="bureau-card">
+          <img src="abdelwadoud.png" alt="Treasurer">
+          <h3>Abdelwadoud EL BAROUJI </h3>
+          <p class="role">Treasurer</p>
+        </div>
+        <div class="bureau-card">
+          <img src="imane.png" alt="Head of partnerships">
+          <h3>Imane OUAZZANI CHAHDI  </h3>
+          <p class="role">Head of partnerships</p>
+        </div>
+        <div class="bureau-card">
+          <img src="basma.png" alt="Event Manager">
+          <h3>Basma JAWHAR  </h3>
+          <p class="role">Event Manager</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="logos">
+      <h2 class="section-title">Our Partnership</h2>
+      <div class="logos-slide">
+        <img src="pie.png">
+        <img src="pe2i.png">
+        <img src="injaz.png">
+        <img src="imitech.png">
+        <img src="eerchad.png">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="section-container">
+      <h2 class="section-title">Get Involved</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <p><i class="fas fa-map-marker-alt"></i> <a style="text-decoration: none; color: white;" href="https://maps.app.goo.gl/zz6bPtir9kLSk7L76">Enactus FSBM, Faculté des Sciences Ben M'Sick - Bd Commandant Driss Al Harti, Casablanca 20670 - Maroc</a></p>
+          <p><i class="fas fa-envelope"></i> <a style="text-decoration: none; color: white;"  href="mailto:enactus24.25fsbm@gmail.com">enactus24.25fsbm@gmail.com.academy</a></p>
+          <p><i class="fas fa-phone"></i> <a style="text-decoration: none; color: white;" href="tel:+212 639 380 894">0600120140</a></p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/3nac1us.fsbm?igsh=YWcyaGQyOGMzNzJo" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@enactus.fsbmposting" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.linkedin.com/company/enactus-fsbmc/" target="_blank"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" action="https://formspree.io/f/myzkjdpn" method="POST">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="tel" id="phone" name="phone" placeholder="066-666-6666" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+          <select name="interest" required>
+            <option value="">Select Interest</option>
+            <option value="visual">Static visual creation (logos, posters, photography, ...)</option>
+            <option value="Animation">Animation and movements</option>
+            <option value="cinema">Visual effects and cinema</option>
+            <option value="typography">Calligraphy and digital typography</option>
+          </select>
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <div id="formOutput"></div>
+
+          <button type="submit" class="cta-button">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+  
+
+  <script>
+    var copy = document.querySelector(".logos-slide").cloneNode(true);
+    document.querySelector(".logos").appendChild(copy);
+
+    const slider = document.querySelector('.slider');
+    let currentIndex = 0;
+    const slides = document.querySelectorAll('.slider img');
+    const totalSlides = slides.length;
+
+    function autoScroll() {
+      currentIndex++;
+      if (currentIndex >= totalSlides) {
+        currentIndex = 0;
+      }
+      const scrollX = slides[currentIndex].offsetLeft;
+      slider.scrollTo({
+        left: scrollX,
+        behavior: 'smooth'
+      });
+    }
+
+    setInterval(autoScroll, 3000); // Change d’image toutes les 3 secondes
+  </script>
+</body>
+</html>
